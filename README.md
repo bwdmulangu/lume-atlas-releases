@@ -1,13 +1,13 @@
-# LUME Atlas (Grimório)
+# Atlas
 
-Guia de Path of Exile 2 para Windows x64. Requer WebView2.
+Guia de Path of Exile 2 para Windows x64 com WebView2.
 
-**[Baixar a versão mais recente](https://github.com/bwdmulangu/lume-atlas-releases/releases/latest)**
+**[Baixar o Atlas para Windows](https://github.com/bwdmulangu/lume-atlas-releases/releases/latest)**
 
-Em **Assets**, escolha o arquivo `Instalar-Grimorio-…exe`. Os arquivos “Source code” contêm apenas esta página.
+Em **Assets**, escolha o instalador `Instalar-Atlas-…exe`. Os arquivos “Source code” contêm apenas esta página.
 
 ## Como atualizar
 
-Abra **Configurações → Atualizações**. Se o campo de repositório estiver vazio, informe `bwdmulangu/lume-atlas-releases`. Selecione **Verificar versão** e abra o instalador após o download.
+Se você usa a versão 3.4.1 ou anterior, feche o aplicativo e instale a nova versão pelo link acima.
 
-[Histórico de versões](https://github.com/bwdmulangu/lume-atlas-releases/releases)
+A partir da versão 3.4.2, abra **Configurações → Atualizações** e selecione **Verificar versão**. O canal oficial é `bwdmulangu/lume-atlas-releases`.
